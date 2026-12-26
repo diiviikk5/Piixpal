@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- seo:start -->
+<meta name="description" content="Slow Rush is a free landing-page hero template (WebGL, 3D, interactive). One HTML file, no build step: copy it, change the words and ship.">
+<link rel="canonical" href="https://piixpal.dvkk.dev/templates/slow-rush/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Piixpal">
+<meta property="og:url" content="https://piixpal.dvkk.dev/templates/slow-rush/">
+<meta property="og:title" content="Slow Rush: Free WebGL Animated Hero Template · Piixpal">
+<meta property="og:description" content="Slow Rush is a free landing-page hero template (WebGL, 3D, interactive). One HTML file, no build step: copy it, change the words and ship.">
+<meta property="og:image" content="https://piixpal.dvkk.dev/templates/slow-rush/thumb.jpg">
+<meta property="og:image:width" content="768">
+<meta property="og:image:height" content="480">
+<meta property="og:image:alt" content="Slow Rush: Free WebGL Animated Hero Template · Piixpal">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Slow Rush: Free WebGL Animated Hero Template · Piixpal">
+<meta name="twitter:description" content="Slow Rush is a free landing-page hero template (WebGL, 3D, interactive). One HTML file, no build step: copy it, change the words and ship.">
+<meta name="twitter:image" content="https://piixpal.dvkk.dev/templates/slow-rush/thumb.jpg">
+<link rel="alternate" type="text/plain" title="Piixpal for AI agents" href="https://piixpal.dvkk.dev/llms.txt">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://piixpal.dvkk.dev/templates/slow-rush/#page","url":"https://piixpal.dvkk.dev/templates/slow-rush/","name":"Slow Rush: Free WebGL Animated Hero Template · Piixpal","description":"Slow Rush is a free landing-page hero template (WebGL, 3D, interactive). One HTML file, no build step: copy it, change the words and ship.","isPartOf":{"@id":"https://piixpal.dvkk.dev/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://piixpal.dvkk.dev/templates/slow-rush/thumb.jpg"},"dateModified":"2026-12-26","inLanguage":"en"},{"@type":"SoftwareSourceCode","@id":"https://piixpal.dvkk.dev/templates/slow-rush/#code","name":"Slow Rush (hero section template)","description":"Slow Rush is a free landing-page hero template (WebGL, 3D, interactive). One HTML file, no build step: copy it, change the words and ship.","url":"https://piixpal.dvkk.dev/templates/slow-rush/","image":"https://piixpal.dvkk.dev/templates/slow-rush/thumb.jpg","codeRepository":"https://github.com/diiviikk5/Piixpal","license":"https://opensource.org/licenses/MIT","programmingLanguage":["JavaScript","HTML","CSS"],"runtimePlatform":"Web browser","isAccessibleForFree":true,"isPartOf":{"@id":"https://piixpal.dvkk.dev/#library"},"author":{"@type":"Organization","name":"Piixpal","url":"https://piixpal.dvkk.dev/"},"genre":"Templates","keywords":"hero section template, templates, free, open source, web component, react, webgl, 3d, raymarch, music, interactive"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Piixpal","item":"https://piixpal.dvkk.dev/"},{"@type":"ListItem","position":2,"name":"Templates","item":"https://piixpal.dvkk.dev/templates/"},{"@type":"ListItem","position":3,"name":"Slow Rush","item":"https://piixpal.dvkk.dev/templates/slow-rush/"}]}]}</script>
+<!-- seo:end -->
+<title data-orig="Slow Rush — hero">Slow Rush: Free WebGL Animated Hero Template · Piixpal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root { --cream:#ffe9cf; --soft:rgba(255,226,198,.80); --deep:#3a0703; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:#6d0f07; color:var(--cream); font-family:"Instrument Sans",system-ui,sans-serif; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
+  a { color:inherit; text-decoration:none; }
+  a:focus-visible, input:focus-visible { outline:2px solid var(--cream); outline-offset:5px; border-radius:6px; }
+
+  /* the gradient is the room before the shader is ready */
+  .hero { position:relative; min-height:100vh; min-height:100svh; isolation:isolate; overflow:hidden;
+    background:radial-gradient(22% 34% at 32% 44%,#ffd9a8 0,#d8593088 45%,transparent 75%),linear-gradient(#5c0b05,#a81c0c 55%,#8f3218 72%,#4e130a); }
+  [data-bg] { position:absolute; inset:0; width:100%; height:100%; z-index:-1; display:block; }
+
+  nav { display:flex; justify-content:space-between; align-items:center; padding:26px clamp(20px,3.6vw,56px); font-size:15px; font-weight:500; }
+  .logo { font-family:Caprasimo,serif; font-size:23px; letter-spacing:-.01em; }
+  .links { display:flex; gap:32px; color:var(--soft); }
+  .links a, .open { transition:color .2s; } .links a:hover, .open:hover { color:#fff; }
+
+  /* the copy hangs on the empty wall, right of the door */
+  .copy { position:absolute; left:63.5%; right:clamp(20px,3vw,48px); top:16.5%; }
+  h1 { font-family:Caprasimo,serif; font-weight:400; font-size:clamp(46px,min(6.3vw,12.4vh),118px); line-height:.91; letter-spacing:-.025em; }
+  h1 span { display:block; }
+  .sub { margin-top:clamp(14px,2.4vh,24px); font-size:clamp(15px,1.2vw,18px); line-height:1.5; color:var(--soft); max-width:23em; }
+  .ctas { margin-top:clamp(16px,2.8vh,28px); display:flex; gap:22px; align-items:center; flex-wrap:wrap; font-size:15px; font-weight:600; }
+  .btn { padding:15px 24px; border-radius:14px; background:var(--cream); color:var(--deep); transition:background .2s, transform .2s; }
+  .btn:hover { background:#fff; } .btn:active { transform:translateY(1px); }
+  .txt { border-bottom:1.5px solid rgba(255,233,207,.45); padding-bottom:2px; transition:border-color .2s; } .txt:hover { border-color:var(--cream); }
+
+  /* slow <-> rush: how fast time runs in the room */
+  .time { position:absolute; left:50%; bottom:clamp(24px,4.4vh,44px); transform:translateX(-50%); display:flex; align-items:center; gap:18px; font-family:Caprasimo,serif; font-size:19px; text-shadow:0 1px 14px rgba(58,7,3,.55); }
+  .time input { -webkit-appearance:none; appearance:none; width:min(38vw,340px); height:32px; background:none; cursor:grab; touch-action:none; }
+  .time input:active { cursor:grabbing; }
+  .time input::-webkit-slider-runnable-track { height:3px; border-radius:3px; background:linear-gradient(90deg,var(--cream) var(--v,0%),rgba(255,233,207,.34) var(--v,0%)); }
+  .time input::-moz-range-track { height:3px; border-radius:3px; background:linear-gradient(90deg,var(--cream) var(--v,0%),rgba(255,233,207,.34) var(--v,0%)); }
+  .time input::-webkit-slider-thumb { -webkit-appearance:none; width:26px; height:26px; margin-top:-11.5px; border-radius:50%; border:0; background:var(--cream); box-shadow:0 3px 14px rgba(58,7,3,.45); }
+  .time input::-moz-range-thumb { width:26px; height:26px; border-radius:50%; border:0; background:var(--cream); box-shadow:0 3px 14px rgba(58,7,3,.45); }
+
+  .rv { opacity:0; animation:in 1.5s cubic-bezier(.2,.7,.2,1) forwards; animation-delay:calc(var(--d,0) * 1ms); }
+  h1 .rv { transform:translateY(.22em); }
+  @keyframes in { to { opacity:1; transform:none; } }
+  .time.rv { animation-name:in2; } @keyframes in2 { to { opacity:1; } }
+  @media (prefers-reduced-motion:reduce) { .rv { animation:none; opacity:1; transform:none !important; } .time.rv { display:none; } }
+
+  @media (max-aspect-ratio:11/10) {
+    .links { display:none; }
+    .copy { left:clamp(20px,6vw,64px); top:92px; right:clamp(20px,6vw,64px); }
+    h1 { font-size:clamp(46px,14.4vw,118px); }
+  }
+</style>
+</head>
+<body>
+<section class="hero">
+  <canvas data-bg aria-hidden="true"></canvas>
+
+  <nav class="rv">
+    <a class="logo" href="#">Longhour</a>
+    <div class="links"><a href="#">Stations</a><a href="#">Schedule</a><a href="#">Records</a></div>
+    <a class="open" href="#">Sign in</a>
+  </nav>
+
+  <div class="copy">
+    <h1><span class="rv" style="--d:250">Let the</span><span class="rv" style="--d:400">hours</span><span class="rv" style="--d:550">pour in.</span></h1>
+    <p class="sub rv" style="--d:800">Longhour is slow radio. One record at a time, played from the first groove to the last.</p>
+    <div class="ctas rv" style="--d:1000"><a class="btn" href="#">Start listening</a><a class="txt" href="#">See tonight’s records</a></div>
+  </div>
+
+  <label class="time rv" style="--d:1400"><span>slow</span><input type="range" min="0" max="100" value="0" aria-label="Speed of time, from slow to rush"><span>rush</span></label>
+</section>
+<script src="bg.js"></script>
+<script>
+  /* the slider sets how fast time runs in the room: 1x at slow, 14x at rush */
+  const room = document.querySelector('[data-bg]'), dial = document.querySelector('.time input');
+  dial.addEventListener('input', () => { room.rate = 1 + 13 * (dial.value / 100) ** 1.6; dial.style.setProperty('--v', dial.value + '%'); });
+</script>
+</body>
+</html>

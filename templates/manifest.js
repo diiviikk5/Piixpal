@@ -16,6 +16,7 @@ window.TEMPLATES = [
   { slug:'fold', name:'Fold', tags:['webgl','gradient','light','agency','design'], poster:'radial-gradient(30% 22% at 42% 40%,#ff6a3a,transparent),radial-gradient(22% 18% at 22% 18%,#7a3cff,transparent),#fff' },
   { slug:'furnace', name:'Furnace', tags:['webgl','fire','glass','wellness','dark'], poster:'linear-gradient(90deg,#000 8%,#ff6a10 24%,#ffe0a8 32%,#ff6a10 40%,#2a0400 58%,#000)' },
   { slug:'currents', name:'Currents', tags:['webgl','3d','raymarch','music','dark'], poster:'radial-gradient(14% 22% at 62% 45%,#e6e6ee,#6b6680 50%,transparent 60%),repeating-linear-gradient(118deg,#140a24 0 5px,#9b7fd0 5px 10px)' },
+  { slug:'slow-rush', name:'Slow Rush', tags:['webgl','3d','raymarch','music','interactive'], poster:'radial-gradient(16% 30% at 32% 42%,#ffe2b8,#d85930 60%,transparent 80%),linear-gradient(#6d0f07,#b0200e 55%,#a8482a 75%,#5a1a0e)' },
   { slug:'ashborne', name:'Ashborne', tags:['webgl','scroll','gsap','experience','video'], poster:'url(ashborne/c3_s.jpg) center/cover' },
   { slug:'ronin', name:'Ronin', tags:['image','illustration','comic','bold','blue'], poster:'linear-gradient(90deg,#003f79 62%,#7a1020 62%,#003f79)' },
   { slug:'respite', name:'Respite', tags:['image','card','light','wellness','illustration'], poster:'linear-gradient(90deg,#e7ebe1 60%,#5d8a4a 60%,#9cc4e6)' },
