@@ -260,7 +260,6 @@ export const navBar = (key, pre = '', ui = '../ui/') => `<header class="nav" id=
       <a href="${pre}./"${(['index', 'sprites', 'pals', 'crowd', 'type', 'powers', 'studio', 'visit', 'agents', 'readme', 'nomad', 'duos'].includes(key) || String(key).startsWith('duo-')) ? ' aria-current="page"' : ''}>Components</a>
       <a href="${ui}"${key.startsWith('ui') ? ' aria-current="page"' : ''}>Pixel UI</a>
       <a href="/templates/"${key === 'templates' ? ' aria-current="page"' : ''}>Templates</a>
-      <a href="/gitpal/"${key === 'gitpal' ? ' aria-current="page"' : ''}>Gitpal<b class="new">new</b></a>
       <a href="${pre}install.html"${key === 'install' ? ' aria-current="page"' : ''}>Install</a>
       <a href="${pre}builder.html"${key === 'builder' || key === 'make' ? ' aria-current="page"' : ''}>Builder</a>
       <a href="/skill/"${key === 'skill' ? ' aria-current="page"' : ''}>Skill<b class="new">new</b></a>
